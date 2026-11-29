@@ -220,6 +220,7 @@ footer nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline
 
       <section id="p-about" hidden>
         <h2>About me</h2>
+        <figure style="margin:0 0 12px"><img src="img/journey.jpg" width="800" height="265" alt="Halid at four stages of his career: in a technician uniform, repairing a copier, in an office beside a copier, and speaking on stage" style="display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)"><figcaption class="asof" style="margin:6px 0 0">Technician · Marketing · Trainer · Speaker</figcaption></figure>
         <p>I started as a copier technician, taught myself the software that replaced paper, and moved into regional marketing, training and sales leadership in enterprise organisations.</p>
         <p>Today I guide businesses and partners across six APAC South markets, teach, and create content as Tech-Savvy Dad: a regular working dad in Singapore who likes making technology useful.</p>
         <ul><li>20+ years in enterprise organisations</li><li>Top 100 LinkedIn creators in Singapore (Favikon)</li></ul>
@@ -517,7 +518,7 @@ function build3D(){
   box(1.9, .05, .3, wood, -1.25, 2.45, -2.84);
   [['#6fd08a', .34], ['#f1e3c8', .28], ['#e8735a', .38], ['#7fb7d9', .26]].forEach(([c, h], i) => box(.09, h, .2, mat(c), -2.05 + i * .11, 2.475 + h / 2, -2.84));
   cyl(.11, .09, .18, mat('#d9a06c'), -1.35, 2.565, -2.84); add(new T.IcosahedronGeometry(.17, 0), mat('#4fae6c'), -1.35, 2.8, -2.84);
-  const ab = item('about', -.72, 2.475, -2.84, .52, {az:14, pol:74, dist:5, look:[-.9, 2.5, -2.9]}); ab.rotation.x = -.12;
+  const ab = item('about', -.72, 2.475, -2.84, .52, {az:12, pol:85, dist:4.6, look:[-.9, 2.55, -2.9]}); ab.rotation.x = -.12;
   box(.54, .42, .04, mat('#f1e3c8'), 0, .21, 0, ab);
   screen(.46, .34, tex(256, 190, (g, w, h) => { g.fillStyle = '#3d7a63'; g.fillRect(0, 0, w, h); g.fillStyle = '#f1e3c8'; [[56, 26], [104, 30], [152, 24], [200, 28], [128, 16]].forEach(([x, r], i) => { const y = i === 4 ? 150 : 96; g.beginPath(); g.arc(x, y - r, r * .62, 0, 7); g.fill(); g.fillRect(x - r * .7, y, r * 1.4, h); }); }), 0, .21, .022, ab);
   const clk = cyl(.28, .28, .04, white, 1.1, 2.7, -2.97, null, 40); clk.rotation.x = Math.PI / 2;
