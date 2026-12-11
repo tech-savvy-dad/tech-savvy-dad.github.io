@@ -56,6 +56,7 @@ header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-betw
 .cta:hover{background:#c4f5cc;color:#0b1f19}a.cta{text-decoration:none}.cta.wide{width:100%}
 .lead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 32px}
 h1{margin:0;flex:1 1 520px;font-size:clamp(32px,5vw,58px);line-height:1.04;letter-spacing:-.03em;font-weight:800;color:var(--green);text-wrap:balance}
+.kick{display:block;margin:0 0 10px;font-size:clamp(15px,1.5vw,17px);line-height:1.3;letter-spacing:0;font-weight:700;color:var(--ink)}
 .lead p{margin:0;flex:1 1 320px;max-width:440px;color:var(--soft);font-size:17px}
 .stage{display:flex;flex-wrap:wrap;gap:20px;align-items:stretch}
 .scene{position:relative;align-self:flex-start;flex:999 1 560px;aspect-ratio:12/7;min-height:min(60svh,430px);border-radius:28px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(900px 500px at 50% 20%,#1b4a3c,#0e2a21 70%)}
@@ -70,6 +71,7 @@ h1{margin:0;flex:1 1 520px;font-size:clamp(32px,5vw,58px);line-height:1.04;lette
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(168,236,180,.7)}70%{box-shadow:0 0 0 12px rgba(168,236,180,0)}100%{box-shadow:0 0 0 0 rgba(168,236,180,0)}}
 .roomnav{display:flex;flex-wrap:wrap;gap:8px}.roomnav .pill.on{background:var(--green);border-color:var(--green);color:#0b1f19}
 .door{position:absolute;top:50%;margin-top:-24px;width:44px;height:48px;border-radius:14px;border:1px solid var(--line);background:#0b1f19d9;font-size:24px;line-height:1}.door:hover{border-color:var(--green);color:var(--green)}.door[disabled]{opacity:.3;cursor:default}
+.totop{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:30;width:52px;height:52px;border-radius:50%;border:0;background:var(--green);color:#0b1f19;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45)}.totop:hover{background:#c4f5cc}
 .view{position:absolute;right:12px;bottom:12px;display:flex;gap:6px}
 .view button{width:44px;height:44px;border-radius:14px;border:1px solid var(--line);background:#0b1f19d9;font-size:20px;font-weight:700;line-height:1}
 .view button:hover{border-color:var(--green);color:var(--green)}
@@ -142,7 +144,7 @@ footer nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline
   </header>
 
   <div class="lead">
-    <h1>From fixing copiers to making paper disappear.</h1>
+    <h1><span class="kick">Keynote speaker and B2B LinkedIn creator in Singapore</span>From fixing copiers to making paper disappear.</h1>
     <p>I'm Halid Bin Ayob: speaker, trainer and B2B LinkedIn creator. Book me to speak on a topic you choose, or work with me on LinkedIn content.</p>
   </div>
 
@@ -313,6 +315,8 @@ footer nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline
   </footer>
 </div>
 
+<button class="totop" id="totop" type="button" aria-label="Back to top" hidden><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 {
@@ -401,6 +405,11 @@ document.addEventListener('keydown', e => {
   if (!sel && e.key === 'ArrowRight') setRoom(roomI + 1);
   if (!sel && e.key === 'ArrowLeft') setRoom(roomI - 1);
 });
+
+/* ---------- back to top ---------- */
+const toTop = $('#totop'), showTop = () => { toTop.hidden = scrollY < 700; };
+addEventListener('scroll', showTop, {passive:true}); showTop();
+toTop.addEventListener('click', () => { scrollTo({top:0, behavior: calm ? 'auto' : 'smooth'}); });
 
 /* ---------- forms ---------- */
 async function send(intent, data, out){
