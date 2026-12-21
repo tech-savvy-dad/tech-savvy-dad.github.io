@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Digitalisation ROI Calculator for Asia · Paperless Payback &amp; 3-Year ROI</title>
+<meta name="description" content="Free ROI calculator for digitalisation and paperless projects in Singapore, Malaysia, Thailand, Vietnam, Indonesia, Taiwan, Hong Kong and Japan. Pay rates from official statistics. Get payback, 3-year ROI and hours saved. Nothing you type leaves your browser.">
+<link rel="canonical" href="https://techsavvydad.sg/roi-calculator/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0b1f19">
+<meta name="author" content="Halid Bin Ayob">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_SG">
+<meta property="og:site_name" content="Halid Bin Ayob · Tech-Savvy Dad">
+<meta property="og:title" content="Free digitalisation ROI calculator for Asia">
+<meta property="og:description" content="How fast does going paperless pay for itself? Payback, 3-year ROI and hours saved, with pay rates from official statistics in 8 Asian markets.">
+<meta property="og:url" content="https://techsavvydad.sg/roi-calculator/">
+<meta property="og:image" content="https://techsavvydad.sg/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Digitalisation ROI calculator","url":"https://techsavvydad.sg/roi-calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Any (runs in the browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"SGD"},"description":"Free calculator for the payback, 3-year ROI and staff hours saved from digitalising paperwork, with default pay rates from official statistics for Singapore, Malaysia, Thailand, Vietnam, Indonesia, Taiwan, Hong Kong and Japan.","inLanguage":"en","areaServed":["Singapore","Malaysia","Thailand","Vietnam","Indonesia","Taiwan","Hong Kong","Japan"],"creator":{"@type":"Person","@id":"https://techsavvydad.sg/#halid","name":"Halid Bin Ayob","alternateName":"Tech-Savvy Dad","url":"https://techsavvydad.sg/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is the ROI of a digitalisation project calculated?","acceptedAnswer":{"@type":"Answer","text":"For each paperwork process, the yearly value is the monthly volume x 12 x minutes saved, costed at the loaded hourly pay of the staff and approvers involved. Time spent looking for documents, and paper, print and storage costs, are added. The total is reduced by a prudence factor, and year 1 is reduced again for adoption. 3-year ROI is the net benefit over three years divided by the three-year cost."}},{"@type":"Question","name":"Where do the pay rates come from?","acceptedAnswer":{"@type":"Answer","text":"Each market uses official statistics: MOM and SingStat for Singapore, DOSM for Malaysia, the National Statistical Office for Thailand, the General Statistics Office for Vietnam, BPS for Indonesia, the Ministry of Labor for Taiwan, the Census and Statistics Department for Hong Kong and MHLW for Japan. Every figure can be replaced with your own."}},{"@type":"Question","name":"Is my data sent anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The calculator runs entirely in your browser. Nothing you type is stored or sent."}},{"@type":"Question","name":"Is this calculator tied to one software product?","acceptedAnswer":{"@type":"Answer","text":"No. It works for any document management, workflow automation or paperless project. Enter the figures from whichever quotation you have."}},{"@type":"Question","name":"Is staff time saved the same as cash saved?","acceptedAnswer":{"@type":"Answer","text":"Not always. Staff time released is capacity your teams can put into higher-value work. It becomes a cash saving only where it avoids overtime, temporary staff or new hires."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://techsavvydad.sg/"},{"@type":"ListItem","position":2,"name":"ROI calculator","item":"https://techsavvydad.sg/roi-calculator/"}]}</script>
+<style>
+:root{color-scheme:dark;--bg:#0b1f19;--card:#133a2e;--tile:#12332a;--field:#081813;--line:#2a5a49;--ink:#fff;--soft:#c9ddd5;--green:#a8ecb4;--amber:#f2c66d}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:72px}
+a{color:var(--ink)}a:hover{color:var(--green)}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px max(4vw,16px) 32px;display:flex;flex-direction:column;gap:22px}
+header.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;text-decoration:none}
+.brand i{width:38px;height:38px;border-radius:12px;background:var(--green);color:#0b1f19;display:grid;place-items:center;font-style:normal;font-size:14px}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 22px;border-radius:99px;background:var(--green);color:#0b1f19;font-weight:800;text-decoration:none;border:0;font:inherit;font-weight:800;cursor:pointer}
+.cta:hover{background:#c4f5cc;color:#0b1f19}.cta.sm{min-height:44px;padding:6px 18px;font-size:15px}
+.ghost{background:transparent;color:var(--green);border:1px solid var(--line)}.ghost:hover{background:var(--tile);color:var(--green)}
+.crumbs{font-size:14px;color:var(--soft)}.crumbs a{color:var(--soft)}
+h1{margin:0;font-size:clamp(30px,6vw,50px);line-height:1.06;letter-spacing:-.02em;font-weight:800;color:var(--green);text-wrap:balance}
+.kick{display:block;margin:0 0 10px;font-size:15px;line-height:1.3;font-weight:700;color:var(--ink)}
+.lead{margin:12px 0 0;font-size:18px;color:var(--soft);max-width:720px}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.trust li{font-size:13px;font-weight:700;padding:5px 12px;border-radius:99px;border:1px solid var(--line);background:var(--tile)}
+h2{margin:0;font-size:clamp(21px,3vw,26px);line-height:1.15;color:var(--green);font-weight:800}
+h3{margin:0;font-size:18px;line-height:1.2;color:var(--green);font-weight:800}
+.grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(340px,.8fr);gap:22px;align-items:start}
+.steps{display:flex;flex-direction:column;gap:16px}
+.card{background:var(--tile);border:1px solid var(--line);border-radius:20px;padding:18px}
+.card-head{display:flex;gap:12px;align-items:center;margin-bottom:6px}
+.num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--green);color:#0b1f19;display:grid;place-items:center;font-weight:800;font-size:14px}
+p.sub{margin:0 0 14px;color:var(--soft)}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 14px}
+.f{display:flex;flex-direction:column;gap:5px}
+.f label{font-size:14px;font-weight:700}
+.hint{font-size:12.5px;color:var(--soft);line-height:1.4}
+.inp{display:flex;align-items:center;background:var(--field);border:1px solid var(--line);border-radius:12px;overflow:hidden;min-height:46px}
+.inp:focus-within{border-color:var(--green);box-shadow:0 0 0 2px rgba(168,236,180,.25)}
+.inp span{padding:0 10px;color:var(--soft);font-size:14px;white-space:nowrap}
+input,select,button{font-family:inherit}
+.inp input,.inp select{flex:1;min-width:0;background:transparent;border:0;color:var(--ink);font-weight:700;font-size:16px;padding:10px 12px;font-variant-numeric:tabular-nums;outline:none}
+.inp select option{background:var(--field);color:var(--ink)}
+.inp input[type=text]{font-weight:600}
+.market{font-size:17px}
+.dept{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:12px}
+.dept.off{background:transparent}
+.dept-head{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.dept-head .right{display:flex;gap:12px;align-items:center}
+.dval{font-variant-numeric:tabular-nums;font-weight:800;color:var(--green);font-size:15px;white-space:nowrap}
+.switch{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--soft);cursor:pointer;min-height:44px}
+.switch input{appearance:none;-webkit-appearance:none;width:44px;height:26px;border-radius:99px;background:var(--field);border:1px solid var(--line);position:relative;cursor:pointer;margin:0}
+.switch input::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:var(--soft);transition:transform .15s}
+.switch input:checked{background:var(--green);border-color:var(--green)}
+.switch input:checked::after{transform:translateX(18px);background:#0b1f19}
+.dept-body{margin-top:12px;display:flex;flex-direction:column;gap:14px}
+.who{font-size:14px;color:var(--soft);margin:4px 0 0}
+.sec{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.pgrid{display:grid;grid-template-columns:minmax(150px,1.8fr) repeat(5,minmax(56px,.55fr)) minmax(84px,.8fr) 30px;gap:6px 8px;align-items:center}
+.prow,.phead{display:contents}
+.phead span{font-size:11.5px;color:var(--soft);font-weight:700;line-height:1.25;align-self:end}
+.phead .grp{color:var(--green)}
+.mini{width:100%;background:var(--field);border:1px solid var(--line);border-radius:9px;color:var(--ink);font-weight:700;font-size:15px;padding:8px 7px;font-variant-numeric:tabular-nums;text-align:right;outline:none;min-height:40px}
+.mini.name{text-align:left;font-weight:600}
+.mini:focus{border-color:var(--green)}
+.ml{display:none;font-size:11.5px;color:var(--soft)}
+.pval{font-variant-numeric:tabular-nums;font-weight:700;text-align:right;font-size:14px;white-space:nowrap}
+.x{background:transparent;border:0;color:var(--soft);font-size:20px;line-height:1;cursor:pointer;padding:6px;border-radius:8px;min-width:30px;min-height:30px}
+.x:hover{color:var(--amber)}
+.add{align-self:flex-start;background:transparent;border:1px dashed var(--line);color:var(--green);border-radius:10px;padding:9px 14px;font-weight:700;font-size:14px;cursor:pointer;min-height:44px}
+.add:hover{border-color:var(--green)}
+.edit{margin-top:8px;background:transparent;border:1px solid var(--line);color:var(--green);border-radius:99px;padding:8px 16px;font-weight:700;font-size:14px;cursor:pointer;min-height:44px}
+.edit::after{content:" \25BE"}.edit[aria-expanded=true]::after{content:" \25B4"}
+.edit:hover{border-color:var(--green)}
+.research{padding:10px 12px;border-left:3px solid var(--green);background:var(--bg);border-radius:0 10px 10px 0;font-size:13.5px;color:var(--soft)}
+.research b{color:var(--ink)}
+.research.est{border-left-color:var(--amber)}
+.summary{position:sticky;top:16px}
+.board{background:var(--card);border:1px solid var(--green);border-radius:20px;padding:18px}
+.verdict{color:var(--soft);margin:6px 0 14px;font-size:15px}
+.verdict b{color:var(--ink)}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:var(--bg);border-radius:14px;padding:12px 14px}
+.kpi .k{font-size:13px;color:var(--soft)}
+.kpi .v{font-size:24px;font-weight:800;color:var(--green);font-variant-numeric:tabular-nums;line-height:1.2;overflow-wrap:anywhere}
+.kpi .n{font-size:12px;color:var(--soft)}
+.bars{display:flex;flex-direction:column;gap:9px}
+.bar-row{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:14px}
+.bar-row .amt{font-variant-numeric:tabular-nums;font-weight:700}
+.track{grid-column:1/-1;height:8px;background:var(--bg);border-radius:4px;overflow:hidden}
+.fill{height:100%;background:var(--green);border-radius:4px;transition:width .2s}
+.fill.cash{background:var(--amber)}
+.sec-title{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin:18px 0 8px}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--soft);font-weight:700;font-size:12.5px}
+tr.total td{font-weight:800;color:var(--green);border-bottom:0}
+.check{display:flex;gap:10px;align-items:flex-start;margin-top:14px;padding:10px 12px;border-radius:12px;background:var(--bg);font-size:13.5px;color:var(--soft)}
+.pill{flex:none;font-size:11.5px;font-weight:800;padding:3px 10px;border-radius:99px;background:var(--green);color:#0b1f19;white-space:nowrap}
+.pill.warn{background:var(--amber)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.actions .cta{flex:1 1 180px}
+.note{font-size:12.5px;color:var(--soft);margin:10px 0 0}
+.band{border-top:1px solid var(--line);padding-top:24px}
+.band>h2{margin-bottom:8px}
+.band>p{color:var(--soft);max-width:820px;margin:0 0 12px}
+.rates small{color:var(--soft);display:block;font-size:12px;line-height:1.35}
+.rates thead{display:none}
+.rates,.rates tbody,.rates tr,.rates td{display:block;width:100%}
+.rates tbody{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.rates tr{background:var(--tile);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.rates td{border:0;padding:6px 0;white-space:normal;text-align:left}
+.rates td.mk{font-size:17px;color:var(--green);padding-top:0}
+.rates td.n{display:grid;grid-template-columns:1fr auto;gap:0 12px;text-align:right}
+.rates td.n::before{content:attr(data-l);text-align:left;color:var(--soft);font-size:13px;grid-row:1/3}
+.rates td.n small{text-align:right}
+.rates td.sr{border-top:1px solid var(--line);margin-top:6px;padding-top:10px;font-size:13.5px}
+ol.src{margin:10px 0 0;padding-left:20px;color:var(--soft);font-size:14px;display:grid;gap:6px;max-width:920px}
+ol.src b{color:var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:700;margin-left:18px}.faq summary:hover{color:var(--green)}.faq p{margin:0 0 12px;color:var(--soft)}
+.help{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.help p{margin:0;color:var(--soft)}
+.help .row{display:flex;flex-wrap:wrap;gap:10px}
+footer{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;color:var(--soft);font-size:14px;border-top:1px solid var(--line);padding-top:18px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 16px}footer nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:5;display:none;align-items:center;justify-content:space-between;gap:10px;padding:10px max(4vw,16px) calc(10px + env(safe-area-inset-bottom));background:rgba(11,31,25,.96);border-top:1px solid var(--line);backdrop-filter:blur(6px)}
+.mbar .m{display:flex;gap:16px;font-variant-numeric:tabular-nums}
+.mbar .m div{display:flex;flex-direction:column;line-height:1.2}
+.mbar .m span{font-size:11.5px;color:var(--soft)}
+.mbar .m b{font-size:17px;color:var(--green)}
+.mbar a{min-height:44px;padding:6px 16px;font-size:14px}
+.print-only{display:none}
+@media (max-width:1000px){
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .summary{position:static}
+  .mbar{display:flex}
+}
+@media (max-width:760px){
+  .pgrid{display:flex;flex-direction:column;gap:10px}
+  .phead{display:none}
+  .prow{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 8px;background:var(--bg);border-radius:12px;padding:10px;position:relative}
+  .prow > .c-name{grid-column:1/-1;padding-right:34px}
+  .prow > .x{position:absolute;top:8px;right:6px}
+  .prow > .pval{grid-column:1/-1;text-align:left;color:var(--green);padding-top:2px}
+  .ml{display:block}
+  .card{padding:16px 14px}
+  .dept-head h3{flex:1 1 100%}
+
+}
+@media (max-width:420px){.kpis{grid-template-columns:1fr 1fr}.kpi .v{font-size:20px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{
+  :root{color-scheme:light}
+  body{background:#fff;color:#111;padding:0;font-size:11pt}
+  .wrap{max-width:none;padding:0}
+  header.top,.crumbs,.mbar,.actions,.add,.x,.help,.faq-band,footer,.no-print{display:none!important}
+  .print-only{display:block}
+  h1,h2,h3,.dval,.kpi .v,tr.total td{color:#14503c!important}
+  .card,.dept,.board,.kpi,.research,.check{background:#fff!important;border-color:#bbb!important;color:#111!important;break-inside:avoid}
+  .grid{display:block}
+  .summary{position:static;margin-top:14px}
+  .inp,.mini{background:#fff!important;border-color:#bbb!important}
+  .inp input,.inp select,.mini{color:#111!important}
+  .hint,.verdict,p.sub,.kpi .k,.kpi .n,.lead,th,.research,.check,.rates small,ol.src{color:#444!important}
+  a{color:#14503c}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><i>TSD</i>Tech-Savvy Dad</a>
+    <a class="cta sm ghost" href="/talks/digital-transformation-change/">My digital transformation talk</a>
+  </header>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › ROI calculator</nav>
+
+  <main style="display:flex;flex-direction:column;gap:22px">
+    <div>
+      <h1><span class="kick">Free digitalisation ROI calculator for Asia</span>How fast does going paperless pay for itself?</h1>
+      <p class="lead">Pick your market, describe the paperwork your teams handle today, and see the payback, 3-year ROI and hours saved. Pay rates come from official statistics, and you can change every number.</p>
+      <ul class="trust"><li>Free, no sign-up</li><li>Nothing you type leaves your browser</li><li>8 markets, local currency</li></ul>
+      <p class="print-only" id="print-head"></p>
+    </div>
+
+    <div class="grid">
+      <div class="steps" id="steps"></div>
+      <aside class="summary" id="results" aria-live="polite">
+        <div class="board">
+          <h2>Your results</h2>
+          <p class="verdict" id="verdict"></p>
+          <div class="kpis">
+            <div class="kpi"><div class="k">Payback</div><div class="v" id="k-pay"></div><div class="n">from go-live</div></div>
+            <div class="kpi"><div class="k">3-year ROI</div><div class="v" id="k-roi"></div><div class="n" id="k-roi-n"></div></div>
+            <div class="kpi"><div class="k">Net benefit, 3 years</div><div class="v" id="k-net"></div><div class="n">after all costs</div></div>
+            <div class="kpi"><div class="k">Staff time released</div><div class="v" id="k-hrs"></div><div class="n" id="k-hrs-n"></div></div>
+          </div>
+          <div class="sec-title">Value per year, by area</div>
+          <div class="bars" id="bars"></div>
+          <div class="sec-title">Three-year view</div>
+          <div class="tbl-wrap"><table id="tbl"></table></div>
+          <div class="check" id="check"></div>
+          <div class="actions">
+            <button class="cta" id="print" type="button">Print or save as PDF</button>
+            <button class="cta ghost" id="reset" type="button">Start again</button>
+          </div>
+          <p class="note">These results are estimates, not a guarantee. They depend on the figures entered and on how fully your teams adopt the new way of working.</p>
+        </div>
+      </aside>
+    </div>
+
+    <section class="band" aria-labelledby="rates-t">
+      <h2 id="rates-t">Pay data behind each market</h2>
+      <p>Staff are costed at the pay of clerical or office support workers, and approvers at the pay of managers, from each market's latest official survey. Monthly pay is basic or regular pay without bonuses, so the results lean cautious. To get an hourly cost, the calculator adds the employer's statutory contributions, then divides a year's pay by <span id="days-txt">240</span> working days of <span id="hpd-txt">8</span> hours.</p>
+      <div class="tbl-wrap"><table class="rates" id="rates"></table></div>
+      <p class="note">Employer contributions are approximate rates for a typical local employee and can differ by age, pay level and scheme. Check them with your payroll team. The investment, printing and rent figures are examples only. Outside Singapore they are scaled to local pay levels so the example keeps the same proportions. Software often costs about the same across the region while pay does not, so enter your real quotation: in lower-pay markets the payback is usually longer.</p>
+    </section>
+
+    <section class="band" aria-labelledby="src-t">
+      <h2 id="src-t">Other research behind the defaults</h2>
+      <ol class="src" id="src"></ol>
+    </section>
+
+    <section class="band faq-band" aria-labelledby="faq-t">
+      <h2 id="faq-t">Questions about this calculator</h2>
+      <div class="faq">
+        <details><summary>How is the ROI of a digitalisation project calculated?</summary><p>For each paperwork process, the yearly value is the monthly volume x 12 x minutes saved, costed at the loaded hourly pay of the staff and approvers involved. Time spent looking for documents, and paper, print and storage costs, are added. The total is reduced by a prudence factor, and year 1 is reduced again for adoption. 3-year ROI is the net benefit over three years divided by the three-year cost.</p></details>
+        <details><summary>Where do the pay rates come from?</summary><p>Each market uses official statistics: MOM and SingStat for Singapore, DOSM for Malaysia, the National Statistical Office for Thailand, the General Statistics Office for Vietnam, BPS for Indonesia, the Ministry of Labor for Taiwan, the Census and Statistics Department for Hong Kong and MHLW for Japan. Every figure can be replaced with your own.</p></details>
+        <details><summary>Is my data sent anywhere?</summary><p>No. The calculator runs entirely in your browser. Nothing you type is stored or sent.</p></details>
+        <details><summary>Is this calculator tied to one software product?</summary><p>No. It works for any document management, workflow automation or paperless project. Enter the figures from whichever quotation you have.</p></details>
+        <details><summary>Is staff time saved the same as cash saved?</summary><p>Not always. Staff time released is capacity your teams can put into higher-value work. It becomes a cash saving only where it avoids overtime, temporary staff or new hires.</p></details>
+      </div>
+    </section>
+
+    <section class="help" aria-labelledby="help-t">
+      <h2 id="help-t">Want your team to see why change is worth it?</h2>
+      <p>I started out fixing copiers and spent 20+ years watching paper slow good teams down. I speak about digital transformation and how to bring people along with it.</p>
+      <div class="row"><a class="cta" href="/talks/digital-transformation-change/">See the digital transformation talk →</a><a class="cta ghost" href="/#book">Get in touch</a></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Halid Bin Ayob · Singapore</span>
+    <nav aria-label="Social"><a href="https://www.linkedin.com/in/techsavvy-dad">LinkedIn</a><a href="https://www.youtube.com/@tech_savvy_dad">YouTube</a><a href="https://www.tiktok.com/@techsavvy_dad">TikTok</a><a href="https://www.instagram.com/tech_savvy_dad">Instagram</a><a href="https://www.threads.com/@tech_savvy_dad">Threads</a></nav>
+  </footer>
+</div>
+
+<div class="mbar" aria-hidden="true">
+  <div class="m"><div><span>Payback</span><b id="m-pay"></b></div><div><span>3-year ROI</span><b id="m-roi"></b></div></div>
+  <a class="cta" href="#results" tabindex="-1">See results</a>
+</div>
+
+<script>
+(function(){
+"use strict";
+
+// ---------- Market data (official statistics) ----------
+// staff = clerical / office support workers, appr = managers, monthly, local currency, excluding employer contributions.
+var MARKETS = {
+  sg:{name:"Singapore", cur:"S$", dp:0, staff:2930, appr:9130, oncost:17,
+      staffNote:"Clerical support workers", apprNote:"Managers and administrators",
+      src:"Ministry of Manpower via SingStat, median gross monthly income of full-time employed residents by occupation, June 2024", year:"2024",
+      how:"Average of the male and female medians, which include employer CPF, divided by 1.17 to take employer CPF out.",
+      url:"https://data.gov.sg/datasets/d_8f024ddf2553d81ee00ede55b1d9b0ff/view", oncostNote:"CPF employer rate, age 55 and below"},
+  my:{name:"Malaysia", cur:"RM", dp:0, staff:2693, appr:6186, oncost:15,
+      staffNote:"Clerical support workers", apprNote:"Managers",
+      src:"Department of Statistics Malaysia (DOSM), Salaries and Wages Survey Report 2025, median monthly salaries and wages by occupation", year:"2025",
+      how:"Median monthly salary as published.",
+      url:"https://www.dosm.gov.my/uploads/release-content/file_20260921120957.pdf", oncostNote:"EPF about 13%, SOCSO and EIS about 2%"},
+  th:{name:"Thailand", cur:"฿", dp:0, staff:14711, appr:29400, oncost:5,
+      staffNote:"All private-sector employees (average)", apprNote:"Twice the staff figure (assumption)",
+      src:"National Statistical Office, Labour Force Survey Q4 2025, average monthly wage of private employees", year:"2025",
+      how:"The survey report does not split wages by occupation, so staff use the private-sector average and approvers are set at twice that.",
+      url:"https://www.nso.go.th/nsoweb/storage/survey_detail/2026/20260223141532_13518.pdf", oncostNote:"Social Security Fund, 5% up to the wage cap"},
+  vn:{name:"Vietnam", cur:"₫", dp:0, staff:9313000, appr:14312000, oncost:21.5,
+      staffNote:"Clerks (office staff)", apprNote:"Leaders, managers and administrators",
+      src:"General Statistics Office, Labour Force Survey Report 2024, average monthly earnings of wage workers by occupation (Table 3.5)", year:"2024",
+      how:"Average monthly earnings as published.",
+      url:"https://www.nso.gov.vn/wp-content/uploads/2026/05/01-Sach-Bao-cao-lao-dong-viec-lam-2024-tieng-Anh_up-web.pdf", oncostNote:"Social, health and unemployment insurance"},
+  id:{name:"Indonesia", cur:"Rp", dp:0, staff:3330000, appr:6660000, oncost:10,
+      staffNote:"All employees (average)", apprNote:"Twice the staff figure (assumption)",
+      src:"BPS-Statistics Indonesia, Sakernas August 2025, average monthly wage of employees", year:"2025",
+      how:"The press release gives one national average, so staff use that and approvers are set at twice that.",
+      url:"https://www.bps.go.id/id/pressrelease/2025/11/05/2479/keadaan-ketenagakerjaan-.html", oncostNote:"BPJS Ketenagakerjaan and Kesehatan"},
+  tw:{name:"Taiwan", cur:"NT$", dp:0, staff:39940, appr:81222, oncost:19,
+      staffNote:"Clerical support workers", apprNote:"Managers and supervisors",
+      src:"Ministry of Labor, 2025 Occupational Wage Survey, average regular monthly earnings, July 2025", year:"2025",
+      how:"Regular monthly earnings as published, which leave out bonuses.",
+      url:"https://www.mol.gov.tw/1607/1632/1633/90814/", oncostNote:"Labour and health insurance, 6% pension"},
+  hk:{name:"Hong Kong", cur:"HK$", dp:0, staff:17500, appr:32700, oncost:5,
+      staffNote:"Clerical support workers", apprNote:"Managers, professionals and associate professionals (one combined group)",
+      src:"Census and Statistics Department, 2025 Annual Earnings and Hours Survey, median monthly wage, May to June 2025", year:"2025",
+      how:"Median monthly wage as published. The survey reports managers together with professionals and associate professionals.",
+      url:"https://www.info.gov.hk/gia/general/202603/23/P2026032300370.htm", oncostNote:"MPF, 5% up to HK$1,500 a month"},
+  jp:{name:"Japan", cur:"¥", dp:0, staff:340600, appr:529200, oncost:15.5,
+      staffNote:"All full-time general workers", apprNote:"Section manager (kacho) level",
+      src:"Ministry of Health, Labour and Welfare, 2025 Basic Survey on Wage Structure, scheduled monthly earnings, June 2025", year:"2025",
+      how:"Scheduled monthly earnings as published, which leave out overtime and bonuses.",
+      url:"https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/14.pdf", oncostNote:"Health, pension, employment and child-support insurance"}
+};
+var ORDER = ["sg","my","th","vn","id","tw","hk","jp"];
+
+var SOURCES = [
+  {name:"Ardent Partners, AP Metrics That Matter in 2025", text:"Average cost to process a supplier invoice of US$9.40. Best-in-class teams: US$2.78 and 3.1 days. All others: US$12.88 and 17.4 days.", url:"https://erp.today/why-ap-workflow-automation-still-leaves-finance-teams-doing-manual-work/"},
+  {name:"APQC, accounts payable benchmarks", text:"Top performers are five times more productive at processing invoices than the bottom quartile, at about one-fifth of the cost.", url:"https://www.apqc.org/blog/4-kpis-set-good-accounts-payable-organizations-apart"},
+  {name:"Nucleus Research, December 2025", text:"Content services and collaboration deployments return US$3.08 for every dollar invested, from six years of ROI case data.", url:"https://nucleusresearch.com/research/single/content-services-and-collaboration-returns-3-08-for-every-dollar-spent/"},
+  {name:"CPF Board, contribution rates from 1 January 2026", text:"Employer contribution of 17% of wages for employees aged 55 and below in Singapore.", url:"https://www.cpf.gov.sg/content/dam/web/employer/employer-obligations/documents/CPFcontributionratesfrom1Jan2026.pdf"}
+];
+
+var SQFT_PER_CABINET = 9;
+
+function P(name, vol, now, after, aNow, aAfter){ return {name:name, vol:vol, now:now, after:after, aNow:aNow||0, aAfter:aAfter||0}; }
+function nice(x){ if (x <= 0) return 0; var p = Math.pow(10, Math.max(0, Math.floor(Math.log10(x)) - 1)); return Math.round(x/p)*p; }
+function niceDec(x){ return x < 10 ? Math.round(x*100)/100 : nice(x); }
+
+// Example costs (investment, printing, rent) start from a Singapore example and are scaled to local pay levels,
+// so the example keeps the same proportions in every market.
+function priceLevel(mk){ var M = MARKETS[mk]; return M.staff / MARKETS.sg.staff; }
+function makeState(mk){
+  var M = MARKETS[mk], L = priceLevel(mk);
+  function dept(id, name, on, people, sNow, sAfter, procs, hardName, est, research){
+    return {id:id, name:name, on:on, open:false, people:people, sNow:sNow, sAfter:sAfter, basic:M.staff, apprBasic:M.appr, procs:procs, hardName:hardName, hardAmt:0, hardCut:50, est:est, research:research};
+  }
+  return {
+    market:mk, org:"", by:"", oncost:M.oncost, days:240, hpd:8,
+    depts:[
+      dept("finance","Finance and accounts",true,4,25,10,
+        [P("Supplier invoice entry, coding and filing",500,10,4,2,1), P("Payment vouchers and approvals",200,8,3,3,1), P("Staff expense claims",150,10,4,3,1), P("Audit and month-end document requests",60,15,3,0,0)],
+        "Late-payment charges and missed early-payment discounts", false,
+        "<b>Research:</b> Ardent Partners' 2025 benchmark puts the average cost of processing a supplier invoice at US$9.40, against US$2.78 and 3.1 days for the best teams. These defaults count labour minutes only."),
+      dept("procurement","Procurement",true,3,25,10,
+        [P("Purchase requisition to PO approval",250,12,5,5,2), P("Three-way matching: PO, delivery order, invoice",400,8,2,0,0), P("Quotation comparison and filing",80,15,8,3,2), P("Supplier onboarding and contract renewals",15,45,20,10,5)],
+        "Duplicate or overpaid supplier invoices", false,
+        "<b>Research:</b> Ardent reports that the best teams clear an invoice in 3.1 days while others take 17.4. Three-way matching is counted here only, so the same invoice is not counted twice under Finance."),
+      dept("warehouse","Warehouse and logistics",true,6,20,8,
+        [P("Delivery orders and proof of delivery: filing",1200,3,1,0,0), P("Proof of delivery retrieval for customer queries",80,15,2,0,0), P("Goods received notes matched to POs",400,5,2,0,0), P("Shipping documents and permits",150,12,6,2,1)],
+        "Invoices unpaid or credited for missing proof of delivery", true,
+        "<b>Estimates to check:</b> Independent benchmarks for warehouse paperwork are limited. Treat these volumes and minutes as a starting point and ask your operations lead to time each task for one week."),
+      dept("hr","Human resources",true,2,25,10,
+        [P("New hire onboarding packs",6,90,35,15,5), P("Personnel file updates",120,8,3,0,0), P("Certification, licence and work pass expiry tracking",60,10,2,0,0), P("Leave and claims forms",250,5,2,2,1), P("Contract renewals and letters",20,30,12,10,5)],
+        "Penalties or lost work from expired certifications and passes", true,
+        "<b>Estimates to check:</b> Independent benchmarks for HR paperwork are limited. Treat these volumes and minutes as a starting point and confirm them with your HR lead."),
+      dept("other","Another department",false,3,20,8,
+        [P("Your process",0,10,4,0,0)],
+        "Direct cost you can avoid", true,
+        "<b>Your own figures:</b> Use this for quality records, service reports, project files or any other paperwork-heavy team. Rename the department and add its processes.")
+    ],
+    paperOn:true, pages:10000, pageCost:niceDec(0.05*L), cabinets:10, rent:niceDec(8*L), paperCut:70,
+    costY1:nice(30000*L), costRun:nice(18000*L), projHrs:160, projRate:"",
+    prudence:75, ramp:60
+  };
+}
+
+function nz(x){ x = parseFloat(x); return isFinite(x) && x > 0 ? x : 0; }
+function hourly(S, monthly){ var h = nz(S.days)*nz(S.hpd); return h > 0 ? nz(monthly)*12*(1+nz(S.oncost)/100)/h : 0; }
+function defaultProjRate(S){ return hourly(S, MARKETS[S.market].appr); }
+
+function calc(S){
+  var p = Math.min(100, nz(S.prudence))/100, days = nz(S.days), items = [], annual = 0, hours = 0;
+  var depts = S.depts.map(function(d){
+    var sr = hourly(S, d.basic), ar = hourly(S, d.apprBasic);
+    var sh = nz(d.people) * Math.max(0, nz(d.sNow)-nz(d.sAfter))/60 * days;
+    var out = {sr:sr, ar:ar, procs:[], hard:nz(d.hardAmt)*Math.min(100,nz(d.hardCut))/100*p};
+    var v = sh*sr, h = sh;
+    d.procs.forEach(function(q){
+      var a = nz(q.vol)*12*Math.max(0, nz(q.now)-nz(q.after))/60, b = nz(q.vol)*12*Math.max(0, nz(q.aNow)-nz(q.aAfter))/60;
+      out.procs.push({value:(a*sr + b*ar)*p});
+      v += a*sr + b*ar; h += a + b;
+    });
+    out.value = v*p + out.hard; out.hours = h*p;
+    if (d.on){ annual += out.value; hours += out.hours; items.push({name:d.name, value:out.value, cash:false}); }
+    return out;
+  });
+  var paper = S.paperOn ? (nz(S.pages)*12*nz(S.pageCost) + nz(S.cabinets)*SQFT_PER_CABINET*nz(S.rent)*12) * Math.min(100,nz(S.paperCut))/100 * p : 0;
+  if (S.paperOn){ annual += paper; items.push({name:"Paper, print and storage", value:paper, cash:true}); }
+  var rate = nz(S.projRate) || defaultProjRate(S);
+  var internal = nz(S.projHrs)*rate;
+  var cost = [nz(S.costY1) + internal, nz(S.costRun), nz(S.costRun)];
+  var ben = [annual*Math.min(100,nz(S.ramp))/100, annual, annual];
+  var net = [0,1,2].map(function(i){return ben[i]-cost[i];});
+  var costs3 = cost[0]+cost[1]+cost[2], ben3 = ben[0]+ben[1]+ben[2];
+  var payback = null, c = -cost[0];
+  for (var m=1; m<=36; m++){
+    if (m===13) c -= cost[1];
+    if (m===25) c -= cost[2];
+    c += (m<=12 ? ben[0] : annual)/12;
+    if (c >= 0){ payback = m; break; }
+  }
+  var yearHours = nz(S.days)*nz(S.hpd);
+  return {depts:depts, items:items, paper:paper, annual:annual, hours:hours, fte: yearHours ? hours/yearHours : 0,
+          internal:internal, cost:cost, ben:ben, net:net, costs3:costs3, ben3:ben3, net3:ben3-costs3,
+          roi: costs3>0 ? (ben3-costs3)/costs3*100 : 0, perDollar: costs3>0 ? ben3/costs3 : 0, payback:payback, delay:annual/12};
+}
+
+// ---------- Formatting ----------
+var S = makeState("sg");
+function cur(){ return MARKETS[S.market].cur; }
+function num(n){ return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+function money(n){ return (n<0?"-":"") + cur() + num(Math.abs(n)); }
+function short(n){
+  var a = Math.abs(n), s = n<0?"-":"";
+  if (a >= 1e9) return s + cur() + (a/1e9).toFixed(a>=1e10?0:1) + "B";
+  if (a >= 1e6) return s + cur() + (a/1e6).toFixed(a>=1e7?0:1) + "M";
+  return money(n);
+}
+function compact(n){
+  var a = Math.abs(n), s = n<0?"-":"";
+  if (a >= 1e9) return s + cur() + (a/1e9).toFixed(1).replace(/\.0$/,"") + "B";
+  if (a >= 1e6) return s + cur() + (a/1e6).toFixed(a>=1e8?0:1).replace(/\.0$/,"") + "M";
+  if (a >= 1e4) return s + cur() + Math.round(a/1e3) + "k";
+  return money(n);
+}
+function payText(r){ return r.payback ? r.payback + (r.payback===1?" month":" months") : "Over 3 years"; }
+function $(id){ return document.getElementById(id); }
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+
+// ---------- Inputs ----------
+function fld(label, k, opt){ opt = opt || {};
+  var v = k.split(".").reduce(function(o, p){return o[p];}, S), id = "f-" + k.replace(/\./g, "-");
+  var input = opt.text ? '<input type="text" id="'+id+'" data-k="'+k+'" data-t="text" value="'+esc(v)+'" placeholder="'+esc(opt.ph||"")+'" autocomplete="off">'
+                       : '<input type="number" inputmode="decimal" id="'+id+'" data-k="'+k+'" value="'+v+'" min="0" step="'+(opt.step||"any")+'"'+(opt.ph?' placeholder="'+esc(opt.ph)+'"':'')+'>';
+  return '<div class="f"><label for="'+id+'">'+esc(label)+'</label><div class="inp">'+(opt.pre?'<span>'+opt.pre+'</span>':'')+input+(opt.suf?'<span>'+opt.suf+'</span>':'')+'</div>'+(opt.hint?'<div class="hint" id="'+id+'-h">'+esc(opt.hint)+'</div>':'')+'</div>';
+}
+function mini(k, v, label, cls){ return '<div class="'+(cls||"")+'"><span class="ml">'+label+'</span><input class="mini'+(cls==="c-name"?" name":"")+'" '+(cls==="c-name"?'type="text" data-t="text"':'type="number" inputmode="decimal" min="0"')+' data-k="'+k+'" value="'+esc(v)+'" aria-label="'+label+'"></div>'; }
+function deptHtml(i){
+  var d = S.depts[i], k = "depts."+i+".", M = MARKETS[S.market];
+  var h = '<div class="dept'+(d.on?"":" off")+'" id="dept-'+i+'"><div class="dept-head"><h3>'+esc(d.name)+'</h3><div class="right"><span class="dval" id="dv-'+i+'"></span><label class="switch"><input type="checkbox" data-on="'+i+'"'+(d.on?" checked":"")+' aria-label="Include '+esc(d.name)+'"></label></div></div>';
+  if (!d.on) return h + '<p class="who">Switch on to include this team.</p></div>';
+  h += '<button type="button" class="edit" data-open="'+i+'" aria-expanded="'+(d.open?"true":"false")+'">'+(d.open?"Hide the figures":"Check and edit the figures")+'</button>';
+  if (!d.open) return h + '</div>';
+  h += '<div class="dept-body">';
+  if (d.id === "other") h += '<div class="fields">'+fld("Department name", k+"name", {text:true})+'</div>';
+  h += '<div class="fields">'+fld("Staff pay a month", k+"basic", {pre:M.cur, hint:"Default: "+M.staffNote.toLowerCase()+", "+M.name+"."})+fld("Approver pay a month", k+"apprBasic", {pre:M.cur, hint:"Default: "+M.apprNote.charAt(0).toLowerCase()+M.apprNote.slice(1)+"."})+'</div>';
+  h += '<div class="sec">Looking for documents</div><div class="fields">'+fld("People handling documents", k+"people", {suf:"people"})+fld("Minutes a day each, today", k+"sNow", {suf:"min"})+fld("Minutes a day each, after", k+"sAfter", {suf:"min"})+'</div>';
+  h += '<div class="sec">Paperwork processes</div><div class="pgrid"><div class="phead"><span>Process</span><span>Volume a month</span><span><span class="grp">Staff</span> min each, today</span><span>after</span><span><span class="grp">Approver</span> min each, today</span><span>after</span><span style="text-align:right">Value a year</span><span></span></div>';
+  d.procs.forEach(function(q, j){ var pk = k+"procs."+j+".";
+    h += '<div class="prow">'+mini(pk+"name", q.name, "Process", "c-name")+mini(pk+"vol", q.vol, "Volume a month")+mini(pk+"now", q.now, "Staff min, today")+mini(pk+"after", q.after, "Staff min, after")+mini(pk+"aNow", q.aNow, "Approver min, today")+mini(pk+"aAfter", q.aAfter, "Approver min, after")+'<div class="pval" id="pv-'+i+'-'+j+'"></div><button type="button" class="x" data-del="'+i+'.'+j+'" aria-label="Remove '+esc(q.name)+'">&times;</button></div>'; });
+  h += '</div><button type="button" class="add" data-add="'+i+'">+ Add a process</button>';
+  h += '<div class="sec">Optional: a direct cost you can avoid</div><div class="fields">'+fld(d.hardName, k+"hardAmt", {pre:M.cur, suf:"a year", hint:"Leave at 0 unless you can show the figure."})+fld("Share you expect to avoid", k+"hardCut", {suf:"%"})+'</div>';
+  h += '<div class="research'+(d.est?" est":"")+'">'+d.research+'</div></div></div>';
+  return h;
+}
+function stepsHtml(){
+  var M = MARKETS[S.market];
+  return '<section class="card"><div class="card-head"><span class="num">1</span><h2>Your market</h2></div><p class="sub">Pick where your team works. Pay rates, currency and employer contributions fill in from official data. Changing the market resets the figures below.</p>'+
+    '<div class="fields"><div class="f"><label for="market">Market</label><div class="inp"><select id="market" class="market">'+ORDER.map(function(k){return '<option value="'+k+'"'+(k===S.market?" selected":"")+'>'+MARKETS[k].name+' ('+MARKETS[k].cur+')</option>';}).join("")+'</select></div></div>'+
+    fld("Organisation name (optional)","org",{text:true,ph:"Shown on your printout"})+fld("Prepared by (optional)","by",{text:true,ph:"Your name"})+'</div>'+
+    '<div class="fields" style="margin-top:12px">'+fld("Employer contributions on top of pay","oncost",{suf:"%",hint:M.oncostNote+" (approximate)."})+fld("Working days a year","days",{suf:"days",hint:"After weekends, leave and public holidays."})+fld("Paid hours a day","hpd",{suf:"hrs"})+'</div></section>'+
+    '<section class="card"><div class="card-head"><span class="num">2</span><h2>Teams that will go digital</h2></div><p class="sub">Each team starts with typical paperwork and example volumes. Open a team to change its pay, processes, volumes and minutes, today and after. Staff and approvers are costed separately.</p><div id="depts">'+
+    S.depts.map(function(d,i){return deptHtml(i);}).join("")+'</div></section>'+
+    '<section class="card"><div class="card-head"><span class="num">3</span><h2>Paper, print and storage</h2></div><p class="sub">Company-wide costs that fall once records are digital.</p><div class="dept-head" style="margin-bottom:10px"><span class="dval" id="dv-paper"></span><label class="switch">Include<input type="checkbox" id="paperOn"'+(S.paperOn?" checked":"")+'></label></div><div class="fields">'+
+    fld("Pages printed for filing a month","pages",{suf:"pages"})+fld("Cost per printed page","pageCost",{pre:M.cur,hint:"Paper, toner and device cost."})+fld("Filing cabinets on your floor","cabinets",{suf:"cabinets",hint:"Counted at 9 sq ft each, including access space."})+fld("Office rent per sq ft a month","rent",{pre:M.cur,hint:S.market==="sg"?"From your lease.":"Example figure. Enter your own lease rate."})+fld("Reduction once records are digital","paperCut",{suf:"%"})+'</div></section>'+
+    '<section class="card"><div class="card-head"><span class="num">4</span><h2>The investment</h2></div><p class="sub">Enter the figures from your vendor\'s quotation. Your own team\'s time is added so you see the full cost.</p><div class="fields">'+
+    fld("Year 1 cost","costY1",{pre:M.cur,hint:"Software, setup and training. Example figure: replace it with your quotation."})+fld("Yearly cost from year 2","costRun",{pre:M.cur,hint:"Example figure: replace with your quotation."})+fld("Internal project hours","projHrs",{suf:"hrs",hint:"Setup, testing and training across teams."})+fld("Hourly cost of your project team","projRate",{pre:M.cur,ph:num(defaultProjRate(S)),hint:"Leave blank to use the approver rate."})+'</div></section>'+
+    '<section class="card"><div class="card-head"><span class="num">5</span><h2>How cautious do you want to be?</h2></div><p class="sub">A case that is already discounted is easier to trust. These two settings do that for you.</p><div class="fields">'+
+    fld("Share of calculated value you count","prudence",{suf:"%",hint:"A safety margin for benefits that don't fully show up."})+fld("Share of full-year value in year 1","ramp",{suf:"%",hint:"Allows for rollout and getting used to it."})+'</div></section>';
+}
+
+function ratesHtml(){
+  var head = '<thead><tr><th>Market</th><th>Staff pay a month</th><th>Approver pay a month</th><th>Employer contributions</th><th>Staff cost a day</th><th>Source</th></tr></thead>';
+  var saved = S.market;
+  var rows = ORDER.map(function(k){
+    var M = MARKETS[k]; S.market = k;
+    var day = M.staff*12*(1+M.oncost/100)/(nz(S.days)||240);
+    var r = '<tr><td class="mk"><b>'+M.name+'</b></td><td class="n" data-l="Staff pay a month">'+money(M.staff)+'<small>'+esc(M.staffNote)+'</small></td><td class="n" data-l="Approver pay a month">'+money(M.appr)+'<small>'+esc(M.apprNote)+'</small></td><td class="n" data-l="Employer contributions">'+M.oncost+'%<small>'+esc(M.oncostNote)+'</small></td><td class="n" data-l="Staff cost a day">'+money(day)+'</td><td class="sr"><a href="'+M.url+'" target="_blank" rel="noopener">'+esc(M.src)+'</a><small>'+esc(M.how)+'</small></td></tr>';
+    return r;
+  }).join("");
+  S.market = saved;
+  return head + '<tbody>' + rows + '</tbody>';
+}
+
+function render(){
+  var r = calc(S);
+  S.depts.forEach(function(d, i){ var o = r.depts[i], el = $("dv-"+i);
+    if (el) el.textContent = d.on ? short(o.value) + " / yr" : "Not counted";
+    if (d.on) d.procs.forEach(function(q, j){ var pv = $("pv-"+i+"-"+j); if (pv) pv.textContent = short(r.depts[i].procs[j].value) + " / yr"; });
+  });
+  $("dv-paper").textContent = S.paperOn ? short(r.paper) + " / yr" : "Not counted";
+  $("k-pay").textContent = payText(r);
+  $("k-roi").textContent = Math.round(r.roi) + "%";
+  $("k-roi-n").textContent = cur() + r.perDollar.toFixed(2) + " back for every " + cur() + "1";
+  $("k-net").textContent = short(r.net3);
+  $("k-hrs").textContent = num(r.hours) + " hrs";
+  $("k-hrs-n").textContent = "a year, about " + r.fte.toFixed(1) + " full-time roles";
+  $("m-pay").textContent = payText(r);
+  $("m-roi").textContent = Math.round(r.roi) + "%";
+  $("verdict").innerHTML = r.payback
+    ? "Going digital is worth about <b>" + money(r.annual) + " a year</b> to " + esc(S.org || "your organisation") + " once fully in use. Each month of delay gives up about <b>" + money(r.delay) + "</b>."
+    : "On these figures the project does not pay back within three years. Check the volumes and costs entered.";
+  var maxV = Math.max.apply(null, r.items.map(function(x){return x.value;}).concat([1]));
+  $("bars").innerHTML = r.items.map(function(x){
+    return '<div class="bar-row"><span>'+esc(x.name)+'</span><span class="amt">'+short(x.value)+'</span><div class="track"><div class="fill'+(x.cash?" cash":"")+'" style="width:'+(x.value/maxV*100).toFixed(1)+'%"></div></div></div>'; }).join("") || '<div class="hint">Switch on at least one team in step 2.</div>';
+  function tr(label, arr, total, cls){ return '<tr'+(cls?' class="'+cls+'"':'')+'><td>'+label+'</td>'+arr.map(function(n){return '<td>'+compact(n)+'</td>';}).join("")+'<td>'+compact(total)+'</td></tr>'; }
+  $("tbl").innerHTML = '<thead><tr><th></th><th>Year 1</th><th>Year 2</th><th>Year 3</th><th>Total</th></tr></thead><tbody>'+tr("Value", r.ben, r.ben3)+tr("Cost", r.cost, r.costs3)+tr("Net", r.net, r.net3, "total")+'</tbody>';
+  var high = r.perDollar > 6;
+  $("check").innerHTML = '<span class="pill'+(high?" warn":"")+'">'+(high?"Above benchmark":"Benchmark check")+'</span><span>This case returns '+r.perDollar.toFixed(2)+' for every 1 spent over three years. Nucleus Research found 3.08 per dollar for content services projects. '+(high?"Expect your finance team to question the inputs, so tighten any that are estimates.":"That keeps your case in a range a finance director will recognise.")+'</span>';
+  $("days-txt").textContent = num(nz(S.days)); $("hpd-txt").textContent = nz(S.hpd);
+  var pr = $("f-projRate"); if (pr) pr.placeholder = num(defaultProjRate(S));
+  var today = new Date().toLocaleDateString("en-SG", {day:"numeric", month:"long", year:"numeric"});
+  $("print-head").textContent = [S.org, MARKETS[S.market].name, today, S.by ? "Prepared by " + S.by : ""].filter(Boolean).join("  |  ");
+  return r;
+}
+function drawAll(){ $("steps").innerHTML = stepsHtml(); $("rates").innerHTML = ratesHtml(); render(); }
+function redrawDept(i){ var old = $("dept-"+i), t = document.createElement("div"); t.innerHTML = deptHtml(i); old.parentNode.replaceChild(t.firstChild, old); render(); }
+function setPath(k, v){ var parts = k.split("."), o = S; for (var a=0; a<parts.length-1; a++) o = o[parts[a]]; o[parts[parts.length-1]] = v; }
+
+$("src").innerHTML = SOURCES.map(function(s){return '<li><b>'+esc(s.name)+'.</b> '+esc(s.text)+' <a href="'+s.url+'" target="_blank" rel="noopener">View source</a></li>';}).join("");
+
+var steps = $("steps");
+steps.addEventListener("input", function(e){
+  var t = e.target; if (!t.dataset.k) return;
+  setPath(t.dataset.k, t.dataset.t === "text" ? t.value : (t.value === "" ? "" : (parseFloat(t.value) || 0)));
+  var m = t.dataset.k.match(/^depts\.(\d+)\.name$/);
+  if (m){ var h3 = $("dept-"+m[1]).querySelector("h3"); if (h3) h3.textContent = t.value || "Another department"; }
+  if (t.dataset.k === "days") $("rates").innerHTML = ratesHtml();
+  render();
+});
+steps.addEventListener("change", function(e){
+  var t = e.target;
+  if (t.id === "market"){ var keep = {org:S.org, by:S.by}; S = makeState(t.value); S.org = keep.org; S.by = keep.by; drawAll(); $("market").focus(); return; }
+  if (t.dataset.on !== undefined){ S.depts[+t.dataset.on].on = t.checked; redrawDept(+t.dataset.on); return; }
+  if (t.id === "paperOn"){ S.paperOn = t.checked; render(); return; }
+});
+steps.addEventListener("click", function(e){
+  var add = e.target.closest("[data-add]"), del = e.target.closest("[data-del]"), op = e.target.closest("[data-open]");
+  if (op){ var oi = +op.dataset.open; S.depts[oi].open = !S.depts[oi].open; redrawDept(oi); var nb = $("dept-"+oi).querySelector("[data-open]"); if (nb) nb.focus(); return; }
+  if (add){ var i = +add.dataset.add; S.depts[i].procs.push(P("New process", 0, 10, 4, 0, 0)); redrawDept(i);
+    var rows = $("dept-"+i).querySelectorAll(".prow"); var inp = rows[rows.length-1].querySelector("input"); inp.focus(); inp.select(); }
+  if (del){ var p = del.dataset.del.split("."); S.depts[+p[0]].procs.splice(+p[1], 1); redrawDept(+p[0]); }
+});
+$("print").addEventListener("click", function(){ render(); window.print(); });
+$("reset").addEventListener("click", function(){ S = makeState(S.market); drawAll(); window.scrollTo(0, $("steps").offsetTop - 10); });
+
+drawAll();
+})();
+</script>
+</body>
+</html>

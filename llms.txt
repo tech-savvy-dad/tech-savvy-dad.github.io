@@ -12,6 +12,10 @@ He speaks for organisations and events across Singapore, Malaysia, Thailand and 
 - [AI tools for smarter work](https://techsavvydad.sg/talks/ai-tools-for-work/): A practical, hands-on look at everyday AI tools for thinking, writing and presenting. Best for working professionals and finance teams.
 - [Tech-savvy parenting in a digital age](https://techsavvydad.sg/talks/parenting-digital-age/): A working dad's take on raising children around screens, games and AI. Best for parent groups, schools and community events.
 
+## Free tools
+
+- [Digitalisation ROI calculator](https://techsavvydad.sg/roi-calculator/): Free calculator for the payback, 3-year ROI and staff hours saved from digitalising paperwork. Covers Singapore, Malaysia, Thailand, Vietnam, Indonesia, Taiwan, Hong Kong and Japan, with default pay rates from each market's official statistics. Runs in the browser; nothing typed is sent anywhere.
+
 ## LinkedIn content collaboration
 
 - [Work with Halid on LinkedIn content](https://techsavvydad.sg/#collab): Sponsored LinkedIn posts in his own voice, 45-minute LinkedIn LIVE sessions and event coverage for B2B brands reaching a professional audience in Singapore and Southeast Asia. Paid content is always labelled as a partnership.
