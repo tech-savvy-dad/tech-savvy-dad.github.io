@@ -473,10 +473,30 @@ OFFERS.forEach(o => {
 $$('#flat .obj').forEach(g => { if (!g.dataset.id) g.classList.remove('obj'); });
 tagBox.addEventListener('click', e => { const t = e.target.closest('[data-id]'); if (t) { sel === t.dataset.id ? home() : select(t.dataset.id); } });
 flat.addEventListener('click', e => { const g = e.target.closest('.obj'); if (g) { sel === g.dataset.id ? home() : select(g.dataset.id); } });
+/* zoom: the drawing eases to 200% around the chosen object, and back out on Back */
+const FULL = [0, 0, 1200, 700], ZOOM = 2;
+let vb = FULL.slice(), vbGoal = FULL.slice(), zooming = false;
+function zoomTo(id){
+  if (!id) vbGoal = FULL.slice();
+  else {
+    const b = document.getElementById(OFFERS.find(o => o.id === id).obj).getBBox();
+    const w = FULL[2] / ZOOM, h = FULL[3] / ZOOM, cx = b.x + b.width / 2, cy = b.y + Math.min(b.height / 2, h / 2);
+    vbGoal = [Math.max(0, Math.min(FULL[2] - w, cx - w / 2)), Math.max(0, Math.min(FULL[3] - h, cy - h / 2)), w, h];
+  }
+  if (!zooming) { zooming = true; requestAnimationFrame(zoomStep); }
+}
+function zoomStep(){
+  vb = vb.map((v, i) => calm ? vbGoal[i] : v + (vbGoal[i] - v) * .1);
+  const done = vb.every((v, i) => Math.abs(vbGoal[i] - v) < .3);
+  if (done) vb = vbGoal.slice();
+  flat.setAttribute('viewBox', vb.map(v => v.toFixed(1)).join(' '));
+  placeTags();
+  if (done) zooming = false; else requestAnimationFrame(zoomStep);
+}
 function paintFlat(){
   flat.classList.toggle('picked', !!sel);
-  $$('#flat .obj').forEach(g => g.classList.toggle('on', g.dataset.id === sel));
-  if (typeof placeTags === 'function') requestAnimationFrame(placeTags);
+  document.querySelectorAll('#flat .obj').forEach(g => g.classList.toggle('on', g.dataset.id === sel));
+  zoomTo(sel);
 }
 /* dots sit on each object (at = share of its width and height), wherever the drawing is scaled to; labels near the right edge open to the left */
 function placeTags(){
@@ -485,6 +505,7 @@ function placeTags(){
     const g = document.getElementById(o.obj); if (!g) return;
     const r = g.getBoundingClientRect();
     const x = r.left - sr.left + r.width * o.at[0], y = r.top - sr.top + r.height * o.at[1], t = tags[o.id];
+    t.style.visibility = x < 4 || y < 4 || x > sr.width - 4 || y > sr.height - 4 ? 'hidden' : '';
     t.classList.toggle('flip', x > sr.width - 190);
     t.style.transform = `translate(${Math.round(t.classList.contains('flip') ? x - t.offsetWidth + 12 : x - 12)}px,${Math.round(y - 22)}px)`;
   });
