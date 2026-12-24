@@ -157,7 +157,7 @@ footer nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline
 @media (min-width:761px){.scene{position:sticky;top:16px}}
 @media (max-width:760px){.scene{flex-basis:100%;margin:0 calc(-1*max(4vw,16px));border-radius:0;border-inline:0}.tag b,.tag.on b{display:none}.tag.on i{background:#fff;border-color:var(--green)}.how{display:none}
   .hero{grid-template-columns:1fr;gap:0}.me{width:min(86vw,400px);justify-self:center}.hi{margin-top:-56px;position:relative;padding-top:0}.hi p{font-size:17px}
-  .tools .chip{display:none}}
+  .tools .chip{display:none}.tools{width:100%;flex-wrap:nowrap}.tools .top-btn{flex:1 1 0;justify-content:center;padding:6px 10px;font-size:14.5px;white-space:nowrap}}
 /* ---------- motion: smooth page changes and scroll reveals ---------- */
 @view-transition{navigation:auto}
 ::view-transition-old(root){animation:.28s ease both vt-out}
@@ -169,6 +169,18 @@ footer nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline
 .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--rd,0s)}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}.rv{opacity:1;transform:none}}
+/* ---------- colour bands: sections alternate deep green and cream ---------- */
+.cream{--ink:#0b1f19;--soft:#33503f;--green:#295c43;--tile:#ffffff;--card:#ffffff;--line:#e2d9c2;color:var(--ink);background:#fdfaf2;box-shadow:0 0 0 100vmax #fdfaf2;clip-path:inset(-2px -100vmax);border-top:0!important;padding:34px 0 36px!important;color-scheme:light}
+.cream .card,.cream .steps li,.cream .quote{box-shadow:0 2px 10px rgba(60,45,15,.07)}
+.cream .cta{background:#0b1f19;color:#a8ecb4}.cream .cta:hover{background:#295c43;color:#fff}
+.cream .pill{border-color:#0b1f19}.cream .pill:hover{background:#0b1f19;color:#a8ecb4;border-color:#0b1f19}
+.cream .steps li::before{color:#fff}
+.cream .quote{background:#ffffff}
+.cream input,.cream select,.cream textarea{background:#ffffff;color:#0b1f19;border-color:#cfc4a8}
+.cream input:focus,.cream select:focus,.cream textarea:focus{border-color:#295c43}
+.cream .status{color:#9a3d00}
+.cream :focus-visible{outline-color:#295c43}
+.cream + .band{border-top:0;padding-top:34px}
 /* ---------- motion: living hero ---------- */
 .aura{position:absolute;inset:-2% -10% 8%;pointer-events:none}
 .aura i{position:absolute;border-radius:50%;will-change:transform}
@@ -222,7 +234,8 @@ footer nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline
     <div class="brand"><i>TSD</i>Tech-Savvy Dad</div>
     <div class="tools">
       <span class="chip"><i></i>Singapore · <span id="clock">now</span></span>
-      <button class="cta" data-go="speaking" type="button" style="min-height:44px">Book me to speak</button>
+      <button class="cta top-btn" data-go="speaking" type="button" style="min-height:44px">Book me to speak</button>
+      <a class="pill top-btn" href="/roi-calculator/" style="display:inline-flex;align-items:center;text-decoration:none;border-color:var(--green)">Free ROI calculator</a>
     </div>
   </header>
 
@@ -321,7 +334,7 @@ footer nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline
     <div><strong>20+ years</strong><span>in enterprise organisations</span></div>
   </section>
 
-  <section class="band" id="talks" aria-labelledby="talks-t">
+  <section class="band cream" id="talks" aria-labelledby="talks-t">
     <h2 id="talks-t">Pick a talk, or bring your own topic</h2>
     <p class="sub">Talk, panel, workshop or webinar. Every talk is shaped around your audience.</p>
     <div class="cards">
@@ -340,7 +353,7 @@ footer nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline
     <a class="cta" href="/roi-calculator/" style="text-decoration:none">Open the ROI calculator →</a>
   </section>
 
-  <section class="band" id="collab" aria-labelledby="collab-t">
+  <section class="band cream" id="collab" aria-labelledby="collab-t">
     <h2 id="collab-t">Work with me on LinkedIn content</h2>
     <p class="sub">I create for a professional audience in Singapore and Southeast Asia. <span data-k="sgShare">39%</span> of my followers are in Singapore and <span data-k="senior">32%</span> hold senior roles.</p>
     <div class="cards">
@@ -365,7 +378,7 @@ footer nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline
     </div>
   </section>
 
-  <section class="band" id="book" aria-labelledby="form-t">
+  <section class="band cream" id="book" aria-labelledby="form-t">
     <h2 id="form-t">Let's make it happen</h2>
     <ol class="steps"><li><b>Send the form</b> with your event or campaign.</li><li><b>We have a short call</b> about your audience and goals.</li><li><b>You get options</b> and my rate card.</li></ol>
     <form id="form" novalidate>
