@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>{const h=document.documentElement;if(!matchMedia('(prefers-reduced-motion:reduce)').matches){h.classList.add('mo');if(!('onpagereveal' in window))h.classList.add('pf')}}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Digitalisation ROI Calculator for Asia · Paperless Payback &amp; 3-Year ROI</title>
 <meta name="description" content="Free ROI calculator for digitalisation and paperless projects in Singapore, Malaysia, Thailand, Vietnam, Indonesia, Taiwan, Hong Kong and Japan. Pay rates from official statistics. Get payback, 3-year ROI and hours saved. Nothing you type leaves your browser.">
@@ -174,6 +175,17 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 16px}footer nav a{text-decoration
 
 }
 @media (max-width:420px){.kpis{grid-template-columns:1fr 1fr}.kpi .v{font-size:20px}}
+/* ---------- motion: smooth page changes and scroll reveals ---------- */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:.28s ease both vt-out}
+::view-transition-new(root){animation:.42s cubic-bezier(.2,.7,.2,1) both vt-in}
+@keyframes vt-out{to{opacity:0}}
+@keyframes vt-in{from{opacity:0;transform:translateY(10px)}}
+.pf .wrap{animation:page-in .45s ease-out both}
+@keyframes page-in{from{opacity:0}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--rd,0s)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}.rv{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{
   :root{color-scheme:light}
@@ -558,6 +570,16 @@ $("reset").addEventListener("click", function(){ S = makeState(S.market); drawAl
 
 drawAll();
 })();
+</script>
+<script>
+/* motion: sections fade and slide up as they come into view (skipped when the phone asks for reduced motion) */
+{
+  const els = [...document.querySelectorAll('main > section.band, footer')];
+  if (document.documentElement.classList.contains('mo') && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin:'0px 0px -6% 0px', threshold:.1});
+    els.forEach(el => { const i = [...el.parentNode.children].indexOf(el) % 4; el.style.setProperty('--rd', (i * .08) + 's'); el.classList.add('rv'); io.observe(el); });
+  }
+}
 </script>
 </body>
 </html>
