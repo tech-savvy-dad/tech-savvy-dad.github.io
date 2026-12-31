@@ -16,6 +16,12 @@ He speaks for organisations and events across Singapore, Malaysia, Thailand and 
 
 - [Digitalisation ROI calculator](https://techsavvydad.sg/roi-calculator/): Free calculator for the payback, 3-year ROI and staff hours saved from digitalising paperwork. Covers Singapore, Malaysia, Thailand, Vietnam, Indonesia, Taiwan, Hong Kong and Japan, with default pay rates from each market's official statistics. Runs in the browser; nothing typed is sent anywhere.
 
+## Things he builds (vibe coded with AI)
+
+- [Things I build](https://techsavvydad.sg/i-build/): Showcase of free games and tools he makes with AI.
+- [Scam or legit?](https://techsavvydad.sg/i-build/scam-or-legit/): Free family scam-awareness game with facts from SPF, ScamShield and CSA.
+- [Stop at 20.27](https://techsavvydad.sg/i-build/stop-at-2027/): Free New Year 2027 stop-the-clock party game.
+
 ## LinkedIn content collaboration
 
 - [Work with Halid on LinkedIn content](https://techsavvydad.sg/#collab): Sponsored LinkedIn posts in his own voice, 45-minute LinkedIn LIVE sessions and event coverage for B2B brands reaching a professional audience in Singapore and Southeast Asia. Paid content is always labelled as a partnership.
