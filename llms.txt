@@ -18,7 +18,8 @@ He speaks for organisations and events across Singapore, Malaysia, Thailand and 
 
 ## Things he builds (vibe coded with AI)
 
-- [Things I build](https://techsavvydad.sg/i-build/): Showcase of free games and tools he makes with AI.
+- [Things I build](https://techsavvydad.sg/i-build/): Showcase of apps, games and tools he makes with AI.
+- [Ramadan Kami](https://ramadan-kami.netlify.app/): Family Ramadan tracker for parents and children, in English, Malay and Indonesian. In testing ahead of Ramadan 2027.
 - [Scam or legit?](https://techsavvydad.sg/i-build/scam-or-legit/): Free family scam-awareness game with facts from SPF, ScamShield and CSA.
 - [Stop at 20.27](https://techsavvydad.sg/i-build/stop-at-2027/): Free New Year 2027 stop-the-clock party game.
 
