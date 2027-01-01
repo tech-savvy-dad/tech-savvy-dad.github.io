@@ -14,7 +14,7 @@ He speaks for organisations and events across Singapore, Malaysia, Thailand and 
 
 ## Free tools
 
-- [Digitalisation ROI calculator](https://techsavvydad.sg/roi-calculator/): Free calculator for the payback, 3-year ROI and staff hours saved from digitalising paperwork. Covers Singapore, Malaysia, Thailand, Vietnam, Indonesia, Taiwan, Hong Kong and Japan, with default pay rates from each market's official statistics. Runs in the browser; nothing typed is sent anywhere.
+- [Digital and AI transformation ROI calculator](https://techsavvydad.sg/roi-calculator/): Free calculator for the payback, ROI, net present value and staff hours saved from any digital transformation, automation or AI project. Users name the software they are proposing and add any business process with its own volumes, minutes and error rates, plus AI costs such as licences, usage per task and upkeep. Covers Singapore, Malaysia, Thailand, Vietnam, Indonesia, Taiwan, Hong Kong and Japan, with default pay rates from each market's official statistics. Runs in the browser; nothing typed is sent anywhere.
 
 ## Things he builds (vibe coded with AI)
 
