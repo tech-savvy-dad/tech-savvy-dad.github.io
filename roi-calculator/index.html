@@ -232,6 +232,12 @@ select.mini option{background:var(--field);color:var(--ink)}
 .split div{background:var(--bg);border-radius:12px;padding:10px 12px;font-size:13px;color:var(--soft)}
 .split b{display:block;font-size:17px;color:var(--ink);font-variant-numeric:tabular-nums}
 #psum{display:none}
+@media (min-width:761px){
+  .rowi:not(.c3){grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(150px,.8fr);background:var(--bg);border-radius:12px;padding:10px 42px 10px 10px;position:relative}
+  .rowi:not(.c3) > .f:first-child{grid-column:span 2}
+  .rowi:not(.c3) > .x{position:absolute;top:6px;right:6px;margin:0}
+  .rowi:not(.c3) > .pval{padding-bottom:12px}
+}
 @media (max-width:760px){
   .rowi,.rowi.c3{grid-template-columns:1fr 1fr;background:var(--bg);border-radius:12px;padding:10px;position:relative}
   .rowi > .f:first-child{grid-column:1/-1;padding-right:34px}
