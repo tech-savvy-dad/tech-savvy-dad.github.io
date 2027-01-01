@@ -295,7 +295,7 @@ footer nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline
         <p>Reach B2B professionals across Singapore and the region with content that feels real, not like an ad.</p>
         <div class="dash" aria-label="My LinkedIn in the past 365 days">
           <div class="big"><strong data-k="impressions">683,868</strong><span>LinkedIn impressions in 365 days</span> <em data-k="impUp">up 39%</em></div>
-          <div><strong data-k="followers">17,638</strong><span>followers</span> <em data-k="folUp">up 92%</em></div>
+          <div><strong data-k="followers">17,638</strong><span>followers</span> <em data-k="folGain" style="display:block;white-space:normal">8,900+ gained in the past year</em></div>
           <div><strong data-k="engagements">22,863</strong><span>engagements</span></div>
         </div>
         <ul><li>Sponsored LinkedIn posts, with TikTok, YouTube and Instagram cross-posts</li><li>45-minute LinkedIn LIVE interviews and sponsored segments</li><li>Paid content is always labelled · special rates for non-profits</li></ul>
@@ -441,14 +441,14 @@ const ROUTES = { speaking:['speaking','7738005ea33869885b714b02a8f28b44'], creat
 const FALLBACK = 'e2df16a279fe324e5f8141a47468414c';
 /* Dashboard numbers. Update these and every tile, panel and the laptop in the office drawing follows.
    Sources: ISCAccountify instructor page and LinkedIn creator analytics (past 365 days). */
-const DATA = { asof:'1 Jan 2027', students:1499, courses:3, sales:480, impressions:683868, impUp:39, followers:17638, folUp:92,
+const DATA = { asof:'1 Jan 2027', students:1499, courses:3, sales:480, impressions:683868, impUp:39, followers:17638, folGain:8900,
   engagements:22863, reactions:19621, comments:3106, sgShare:38, senior:32 };
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const fmt = n => n.toLocaleString('en-SG');
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const V = { taught:fmt(DATA.students + DATA.sales), students:fmt(DATA.students), courses:DATA.courses, sales:fmt(DATA.sales), impressions:fmt(DATA.impressions),
-  impUp:`up ${DATA.impUp}%`, followers:fmt(DATA.followers), folUp:`up ${DATA.folUp}%`, engagements:fmt(DATA.engagements), reactions:fmt(DATA.reactions),
+  impUp:`up ${DATA.impUp}%`, followers:fmt(DATA.followers), folGain:`${fmt(DATA.folGain)}+ gained in the past year`, engagements:fmt(DATA.engagements), reactions:fmt(DATA.reactions),
   comments:fmt(DATA.comments), sgShare:DATA.sgShare + '%', senior:DATA.senior + '%', asof:DATA.asof };
 $$('[data-k]').forEach(e => { e.textContent = V[e.dataset.k]; });
 $('#m-co').style.width = Math.max(2, DATA.comments / DATA.reactions * 100) + '%';
